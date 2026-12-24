@@ -66,7 +66,7 @@ dependencies:
   background_downloader:
     git:
       url: https://github.com/edde746/background_downloader
-      ref: 021e2075260e324b7440a5c81b57bf0242d35020
+      ref: c95d60d0479da1623892de12cfc45ee703492d67
   sentry_flutter: ^9.25.0
   auto_updater:
     git:
